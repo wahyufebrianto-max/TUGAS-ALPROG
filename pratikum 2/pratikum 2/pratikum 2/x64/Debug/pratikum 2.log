@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\tugas alprog wahyu\pratikum 2\pratikum 2\pratikum 2\main.cpp(8,14): warning C4305: 'initializing': truncation from 'double' to 'float'
+  pratikum 2.vcxproj -> C:\tugas alprog wahyu\pratikum 2\pratikum 2\x64\Debug\pratikum 2.exe
